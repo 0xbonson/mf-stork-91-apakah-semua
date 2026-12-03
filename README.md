@@ -9,7 +9,7 @@ text entry for the make.fun bounty u-coral-stork-91-apakah-semua-air-sama-09b338
 ## Run it
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
 ---
